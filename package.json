@@ -1,0 +1,13 @@
+{
+  "name": "azure-resource-investigator-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server to investigate Azure subscriptions, resource groups, and resources",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.23.0"
+  }
+}
